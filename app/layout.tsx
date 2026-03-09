@@ -6,7 +6,9 @@ export const metadata = {
   description: "Yoga sessions and workshops in India and Australia",
 };
 
-export default function RootLayout({ children }) {
+import { ReactNode } from "react";
+
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html>
       <body>
